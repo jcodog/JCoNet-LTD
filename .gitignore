@@ -26,12 +26,10 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-mprocs.log*
 
 # local env files
 .env
 .env*.local
-.dev.vars
 
 # vercel
 .vercel
@@ -40,11 +38,9 @@ mprocs.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# wrangler
-.wrangler
-.dev.vars
 
 # mailchannels dkim stuff
 priv_key.pem
 priv_key.txt
 pub_key_record.txt
+.neon
