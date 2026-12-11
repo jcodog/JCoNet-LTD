@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 288" role="img" aria-labelledby="title description">
+<title id="title">JCoNet LTD symbol / primary</title>
+<desc id="description">Hand-constructed interlocking J C N monogram. Transparent background. primary palette.</desc>
+<g transform="translate(12 12)"><g id="symbol" aria-label="Interlocking J C N">
+<path id="symbol-j-hook" fill="#090A0D" fill-rule="evenodd" d="M180 8H254V40C229 68 216 99 216 130V151C216 196 185 224 137 224H30L78 166H134C163 166 180 149 180 122Z"/>
+<path id="symbol-c-n-bridge" fill="#090A0D" fill-rule="evenodd" d="M359 6H467C486 6 496 14 512 31L650 172V110L716 36V252H628C622 252 618 250 614 245L478 91C465 75 450 70 430 70H365C329 70 300 96 300 128C300 160 329 186 365 186H433V252H359C288 252 231 198 231 129C231 60 288 6 359 6Z"/>
+<path id="symbol-n-left-stem" fill="#090A0D" fill-rule="evenodd" d="M449 85C459 89 469 99 479 110L516 151V252H449Z"/>
+<path id="symbol-j-sweep" fill="#155DFF" fill-rule="evenodd" d="M25 235H137C183 235 211 214 225 178C231 194 240 210 251 221C235 246 212 258 174 258H4L19 239Q22 235 25 235Z"/>
+<path id="symbol-n-wedge" fill="#155DFF" fill-rule="evenodd" d="M586 74L642 12Q646 8 651 8H714Q720 8 716 13L627 115Q624 119 621 115L586 81Q583 78 586 74Z"/>
+</g></g>
+</svg>
