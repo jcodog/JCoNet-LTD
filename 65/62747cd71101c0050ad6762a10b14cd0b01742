@@ -1,0 +1,31 @@
+src/app/robots.ts
+  s_30fde8dfa7de7e::t_b886bed89fd9cf 2,12-13
+public/site.webmanifest
+  s_30fde8dfa7de7e::t_b886bed89fd9cf 10-12
+src/app/layout.tsx
+  s_30fde8dfa7de7e::t_b886bed89fd9cf 1,6,9-18,20-27
+src/lib/site.ts
+  s_30fde8dfa7de7e::t_b886bed89fd9cf 1-7
+src/app/(root)/page.tsx
+  s_30fde8dfa7de7e::t_b886bed89fd9cf 1,9,12-43,48-51,94,98
+src/app/sitemap.ts
+  s_30fde8dfa7de7e::t_b886bed89fd9cf 3,6
+src/app/(root)/opengraph-image.tsx
+  s_30fde8dfa7de7e::t_0f48e267871686 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6562747cd71101c0050ad6762a10b14cd0b01742",
+  "prompts": {},
+  "sessions": {
+    "s_30fde8dfa7de7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2675a-7a94-7413-9950-ea1cbfa735d9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Jason Connolly <jcodog@jconet.co.uk>"
+    }
+  }
+}
