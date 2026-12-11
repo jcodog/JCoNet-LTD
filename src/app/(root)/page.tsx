@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowDown, ArrowUpRight, Mail } from "lucide-react";
@@ -5,12 +6,49 @@ import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Products } from "@/components/LandingPage/Products";
 import { Signal } from "@/components/LandingPage/Signal";
+import { site } from "@/lib/site";
 
 const email = "customer_support@jconet.co.uk";
+const title = `${site.name} | CodStats and Cleo`;
+
+export const metadata: Metadata = {
+  title: { absolute: title },
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: site.name,
+    locale: "en_GB",
+    title,
+    description: site.description,
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@JCoNetLTD",
+    title,
+    description: site.description,
+  },
+};
+
+const organization = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: site.name,
+  alternateName: "JCoNet",
+  url: site.url,
+  description: site.description,
+  logo: `${site.url}/jconet-avatar-dark-1024.png`,
+  email,
+  sameAs: [site.twitch, site.x],
+};
 
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organization).replace(/</g, "\\u003c") }}
+      />
       <a className="skip" href="#main">Skip to content</a>
       <header className="shell masthead">
         <Link href="/" className="brand">
@@ -53,11 +91,11 @@ export default function Home() {
             <p>Catch a camo grind on Twitch or follow along on X for product news.</p>
           </div>
           <div className="networks">
-            <a href="https://www.twitch.tv/jconet">
+            <a href={site.twitch}>
               <svg aria-hidden viewBox="0 0 24 24"><path d="M4 1 1 5v15h6v3h3l3-3h5l5-5V1H4zm17 13-4 4h-5l-3 3v-3H5V3h16v11zM11 6h2v6h-2zm5 0h2v6h-2z"/></svg>
               Twitch <ArrowUpRight aria-hidden />
             </a>
-            <a href="https://x.com/JCoNetLTD">
+            <a href={site.x}>
               <svg aria-hidden viewBox="0 0 24 24"><path d="M18.9 2H22l-7.5 8.6L23 22h-6.7l-5.2-6.9L5 22H2l7.7-8.8L1.5 2h6.9l4.7 6.3L18.9 2ZM17.3 20h1.9L7.4 3.9h-2L17.3 20Z"/></svg>
               X (Twitter) <ArrowUpRight aria-hidden />
             </a>

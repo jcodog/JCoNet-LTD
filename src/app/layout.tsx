@@ -1,22 +1,30 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/manrope/index.css";
 import "@/styles/globals.css";
 import { ThemeProvider } from "@/components/providers/theme";
 
-const title = "JCoNet LTD | CodStats and Cleo";
-const description = "Independent UK software studio behind CodStats for Call of Duty players and Cleo for Discord communities.";
+import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://jconet.co.uk"),
-  title, description,
-  icons: { icon: "/jconet-avatar-dark.svg", apple: "/jconet-avatar-dark-1024.png" },
-  manifest: "/site.webmanifest",
-  alternates: { canonical: "/" },
-  openGraph: {
-    title, description, siteName: "JCoNet LTD", locale: "en_GB", type: "website", url: "/",
-    images: [{ url: "/jconet-avatar-dark-1024.png", width: 1024, height: 1024, alt: "JCoNet LTD" }],
+  metadataBase: new URL(site.url),
+  applicationName: site.name,
+  title: { default: site.name, template: `%s | ${site.name}` },
+  description: site.description,
+  icons: {
+    icon: [
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/jconet-avatar-dark.svg", sizes: "any", type: "image/svg+xml" },
+    ],
+    apple: { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
   },
-  twitter: { card: "summary", site: "@JCoNetLTD", title, description },
+  manifest: "/site.webmanifest",
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f9fbff" },
+    { media: "(prefers-color-scheme: dark)", color: "#06090f" },
+  ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
