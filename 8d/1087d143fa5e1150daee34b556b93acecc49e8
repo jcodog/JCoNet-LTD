@@ -1,0 +1,21 @@
+README.md
+  s_edf9dcbf97476a::t_1649f734c9826d 17
+src/app/(root)/page.tsx
+  s_edf9dcbf97476a::t_1649f734c9826d 3,9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8d1087d143fa5e1150daee34b556b93acecc49e8",
+  "prompts": {},
+  "sessions": {
+    "s_edf9dcbf97476a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26730-1668-7f70-b02e-66415b7041cd",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Jason Connolly <jcodog@jconet.co.uk>"
+    }
+  }
+}
