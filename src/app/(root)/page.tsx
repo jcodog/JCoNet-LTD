@@ -1,12 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight, Download, Mail } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Products } from "@/components/LandingPage/Products";
 import { Signal } from "@/components/LandingPage/Signal";
 
-const email = "hello@jconet.ltd";
+const email = "customer_support@jconet.co.uk";
 
 export default function Home() {
   return (
@@ -66,7 +66,6 @@ export default function Home() {
       </main>
       <footer className="shell">
         <span>© {new Date().getFullYear()} JCoNet LTD</span>
-        <a href="/api/brand" download><Download aria-hidden />Logo pack (ZIP)</a>
         <a href={`mailto:${email}`}><Mail aria-hidden />{email}</a>
       </footer>
     </>
