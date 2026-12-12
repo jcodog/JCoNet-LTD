@@ -1,0 +1,25 @@
+src/app/(root)/page.tsx
+  s_30fde8dfa7de7e::t_8458503e6a525e 9,17-28,34,41
+src/app/jconet-share.png/route.tsx
+  s_30fde8dfa7de7e::t_8458503e6a525e 3,5,7,30
+src/app/robots.ts
+  s_30fde8dfa7de7e::t_8458503e6a525e 6-10
+src/lib/site.ts
+  s_30fde8dfa7de7e::t_8458503e6a525e 8-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "52639ea7fa02e0810014cb2abcba59df8b4a1a25",
+  "prompts": {},
+  "sessions": {
+    "s_30fde8dfa7de7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2675a-7a94-7413-9950-ea1cbfa735d9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Jason Connolly <jcodog@jconet.co.uk>"
+    }
+  }
+}
