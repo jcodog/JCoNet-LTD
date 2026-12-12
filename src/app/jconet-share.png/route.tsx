@@ -1,11 +1,10 @@
 import { readFile } from "node:fs/promises";
 import { ImageResponse } from "next/og";
+import { socialImage } from "@/lib/site";
 
-export const alt = "JCoNet LTD | Tools for gamers and communities";
-export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+export const dynamic = "force-static";
 
-export default async function OpenGraphImage() {
+export async function GET() {
   const logo = await readFile("public/jconet-lockup-horizontal-white-blue.svg", "base64");
 
   return new ImageResponse(
@@ -28,6 +27,6 @@ export default async function OpenGraphImage() {
       <img src={`data:image/svg+xml;base64,${logo}`} width={804} height={104} alt="JCoNet LTD" />
       <div style={{ marginTop: 48 }}>Tools for gamers and communities.</div>
     </div>,
-    size,
+    { width: socialImage.width, height: socialImage.height },
   );
 }

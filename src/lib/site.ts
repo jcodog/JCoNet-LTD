@@ -5,3 +5,11 @@ export const site = {
   twitch: "https://www.twitch.tv/jconet",
   x: "https://x.com/JCoNetLTD",
 };
+
+export const socialImage = {
+  url: `${site.url}/jconet-share.png`,
+  type: "image/png",
+  width: 1200,
+  height: 630,
+  alt: "JCoNet LTD | Tools for gamers and communities",
+};

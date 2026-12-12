@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Products } from "@/components/LandingPage/Products";
 import { Signal } from "@/components/LandingPage/Signal";
-import { site } from "@/lib/site";
+import { site, socialImage } from "@/lib/site";
 
 const email = "customer_support@jconet.co.uk";
 const title = `${site.name} | CodStats and Cleo`;
@@ -14,17 +14,31 @@ const title = `${site.name} | CodStats and Cleo`;
 export const metadata: Metadata = {
   title: { absolute: title },
   alternates: { canonical: "/" },
+  robots: {
+    index: true,
+    follow: true,
+    "max-image-preview": "large",
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
     type: "website",
     url: "/",
     siteName: site.name,
     locale: "en_GB",
+    images: [{ ...socialImage, secureUrl: socialImage.url }],
     title,
     description: site.description,
   },
   twitter: {
     card: "summary_large_image",
     site: "@JCoNetLTD",
+    images: [socialImage],
     title,
     description: site.description,
   },
