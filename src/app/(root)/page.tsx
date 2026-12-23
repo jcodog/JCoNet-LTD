@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight, Mail } from "lucide-react";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/ThemeToggle";
+import { SiteFooter } from "@/components/SiteFooter";
 import { Products } from "@/components/LandingPage/Products";
 import { Signal } from "@/components/LandingPage/Signal";
 import { site, socialImage } from "@/lib/site";
 
-const email = "customer_support@jconet.co.uk";
+const email = site.supportEmail;
 const title = `${site.name} | CodStats and Cleo`;
 
 export const metadata: Metadata = {
@@ -116,10 +117,7 @@ export default function Home() {
           </div>
         </section>
       </main>
-      <footer className="shell">
-        <span>© {new Date().getFullYear()} JCoNet LTD</span>
-        <a href={`mailto:${email}`}><Mail aria-hidden />{email}</a>
-      </footer>
+      <SiteFooter />
     </>
   );
 }
