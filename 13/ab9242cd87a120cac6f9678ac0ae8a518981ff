@@ -1,0 +1,25 @@
+next.config.mjs
+  s_30fde8dfa7de7e::t_c0eb16b8069342 5-11
+src/app/(root)/page.tsx
+  s_30fde8dfa7de7e::t_2a4772d5ef3a1a 4,7,12,120
+src/styles/globals.css
+  s_30fde8dfa7de7e::t_5065a6c13a1b9e 137-173
+src/lib/site.ts
+  s_30fde8dfa7de7e::t_fdad508cb85721 4-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "13ab9242cd87a120cac6f9678ac0ae8a518981ff",
+  "prompts": {},
+  "sessions": {
+    "s_30fde8dfa7de7e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2675a-7a94-7413-9950-ea1cbfa735d9",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Jason Connolly <jcodog@jconet.co.uk>"
+    }
+  }
+}
