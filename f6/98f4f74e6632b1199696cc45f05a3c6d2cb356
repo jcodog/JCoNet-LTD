@@ -1,0 +1,24 @@
+src/components/LandingPage/NewYearCountdown.tsx
+  s_7a97bbc3c366de::t_10972181cc407d 1-51
+src/app/(root)/page.tsx
+  s_7a97bbc3c366de::t_10972181cc407d 10,100
+src/styles/globals.css
+  s_7a97bbc3c366de::t_10972181cc407d 87-98,101-104,145-147
+  s_7a97bbc3c366de::t_7b105f5a0c8289 99-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f698f4f74e6632b1199696cc45f05a3c6d2cb356",
+  "prompts": {},
+  "sessions": {
+    "s_7a97bbc3c366de": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b588-38c4-7852-a546-b9562e100c01",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Jason Connolly <jcodog@jconet.co.uk>"
+    }
+  }
+}
