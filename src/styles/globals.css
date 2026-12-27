@@ -84,6 +84,24 @@ h1 span { color: var(--blue); }
 .intro p, .community p { color: var(--muted); line-height: 1.65; text-wrap: pretty; }
 .intro p { font-size: clamp(1rem,1.4vw,1.22rem); max-width: 26em; margin: 1.5rem 0 2rem; }
 .monogram { width: 85%; justify-self: center; }
+.new-year { border-bottom: 1px solid var(--border); }
+.countdown { display: flex; align-items: center; gap: 2rem; min-height: 7.5rem; }
+.countdown h2 { font-size: clamp(1.5rem, 2.25vw, 2rem); }
+.countdown h2 span { color: var(--blue); }
+.countdown::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+.countdown [role="timer"] {
+  order: 1; display: grid; grid-template-columns: repeat(4, 1fr); width: min(45%, 26rem);
+  font-size: clamp(2rem, 3vw, 2.75rem); font-weight: 700; line-height: 1;
+  font-variant-numeric: tabular-nums; letter-spacing: -.045em; text-align: center;
+}
+.countdown [role="timer"] div { position: relative; }
+.countdown [role="timer"] div + div::before {
+  content: ""; position: absolute; left: -.05em; top: .32em; width: .1em; height: .1em;
+  border-radius: 50%; background: var(--blue); box-shadow: 0 .3em var(--blue);
+}
+.countdown [role="timer"] span {
+  display: block; margin-top: .5rem; font-size: .8125rem; font-weight: 600; letter-spacing: normal; color: var(--muted);
+}
 .catalogue { padding-block: clamp(3rem,5vw,5rem); }
 .products { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.5rem; margin-top: 2rem; }
 .product { position: relative; overflow: hidden; padding: 2rem .5rem 0; transition: border-color .2s; }
@@ -124,6 +142,9 @@ footer span { margin-right: auto; }
   h1 { font-size: clamp(2rem,9.25vw,3.8rem); }
   .intro p { max-width: 26rem; margin: 1.2rem 0 1.5rem; }
   .monogram { width: min(62%,285px); }
+  .countdown { flex-direction: column; justify-content: center; gap: 1.25rem; min-height: 10rem; }
+  .countdown::after { display: none; }
+  .countdown [role="timer"] { width: min(100%, 24rem); }
   .signal { inset: auto 0 -1% auto; width: 185%; height: 40%; }
   .hero::before { background-position: bottom; background-size: 100% 55%; background-repeat: no-repeat; }
   .products { grid-template-columns: 1fr; }

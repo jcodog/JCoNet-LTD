@@ -7,6 +7,7 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 import { SiteFooter } from "@/components/SiteFooter";
 import { Products } from "@/components/LandingPage/Products";
 import { Signal } from "@/components/LandingPage/Signal";
+import { NewYearCountdown } from "@/components/LandingPage/NewYearCountdown";
 import { site, socialImage } from "@/lib/site";
 
 const email = site.supportEmail;
@@ -96,6 +97,7 @@ export default function Home() {
             <Image className="monogram hidden dark:block" src="/jconet-symbol-white-blue.svg" alt="" width={744} height={288} priority />
           </div>
         </section>
+        <NewYearCountdown />
         <section className="shell catalogue" id="products" aria-labelledby="products-title">
           <h2 id="products-title">Our products</h2>
           <Products url={process.env.NEON_REALTIME_URL} />
